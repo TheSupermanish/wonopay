@@ -17,7 +17,7 @@
     "@solana/web3.js": "^1.99.0",
     "@tailwindcss/postcss": "^4.3.4",
     "@wono/sdk": "0.2.0",
-    "mongodb": "^6.22.0",
+    "mongodb": "^7.9.0",
     "motion": "^12.43.0",
     "next": "16.4.5",
     "react": "19.3.1",
